@@ -8,7 +8,4 @@ logging:
   level:
     root: INFO
 
-spring:
-  http:
-    converters:
-      preferred-json-mapper: jackson2
+
