@@ -11,4 +11,4 @@ logging:
 spring:
   jackson:
     serialization:
-      write-dates-as-timestamps: false
+      WRITE_DATES_AS_TIMESTAMPS: false
