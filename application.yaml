@@ -2,13 +2,25 @@ management:
   endpoints:
     web:
       exposure:
-        include: health, info, metrics, prometheus
+        include:
+          - health
+          - info
+          - metrics
+          - prometheus
+
   endpoint:
-    prometheus:
+    health:
+      show-details: always
+
+  health:
+    livenessstate:
+      enabled: true
+
+    readinessstate:
       enabled: true
 
 logging:
   level:
-    root: INFO
+    root: DEBUG
 
 
